@@ -1,5 +1,24 @@
 {
   "entries": {
+    "celestial-data-narrative": {
+      "aliases": [
+        "星际叙事型信息可视化",
+        "星际叙事",
+        "Celestial Data Narrative"
+      ],
+      "description": "写实空间叙事、语义隐喻、数据定位与浅色玻璃拟态的视觉方案及提示词",
+      "domains": [
+        "image-design"
+      ],
+      "id": "celestial-data-narrative",
+      "manifest": "exports/entries/celestial-data-narrative.json",
+      "sha256": "2fd34f0af330fd7aca601d9acdc40409628015ab01c4d8f5aea4a4538a3723c0",
+      "stages": [
+        "visual-plan",
+        "image-generation"
+      ],
+      "type": "skill"
+    },
     "channel-draft-review": {
       "aliases": [
         "成稿审校",
