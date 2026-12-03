@@ -1,0 +1,77 @@
+{
+  "adaptation": {
+    "changed": [
+      "根据真实信息结构选择场景与路径",
+      "明确定量定位和确定性数据叠加边界",
+      "分离方案阶段和实际生成阶段"
+    ],
+    "omitted": [
+      "第三方参考截图、品牌标识及未经独立验证的分数",
+      "非功能性界面控件"
+    ],
+    "relationship": "original",
+    "retained": [
+      "参考截图的浅色写实空间、金色轨迹、空间锚定与轻量玻璃界面"
+    ]
+  },
+  "aliases": [
+    "星际叙事型信息可视化",
+    "星际叙事",
+    "Celestial Data Narrative"
+  ],
+  "cases": [
+    "celestial-benchmark",
+    "celestial-roadmap",
+    "celestial-parallel",
+    "celestial-ecosystem",
+    "celestial-north-star"
+  ],
+  "content_sha256": "86ff90cf3bee85ce6a18a8d00f5fab817312c217c06794d3c5783e48407ee897",
+  "description": "写实空间叙事、语义隐喻、数据定位与浅色玻璃拟态的视觉方案及提示词",
+  "domains": [
+    "image-design"
+  ],
+  "entry": "SKILL.md",
+  "files": {
+    "CHECKLIST.md": "63334c38e3f603318523f4dfa5feb076a8c4eea1cecd475ae00c6b3366cd72a4",
+    "PROMPT.md": "ae3262c595e4cd5707a796236750794cd97f723c709911fb7d6f72bea8ef2992",
+    "SKILL.md": "112a6afca05b312c3f13065d1f6f44b17f872324c6027aaaf09ccb5b4edd323d",
+    "design-system/tokens.json": "bfe31c3fe3d843e68d955d5bc15d2e8472ca522ffbf3ed0dbd2a70b3e90a25c4",
+    "references/examples.md": "8ce6b0750d256c091186609bdc0183523e917dcb7db20bd7ddffba311ed61cab"
+  },
+  "id": "celestial-data-narrative",
+  "inputs": [
+    "主题与受众",
+    "事实底稿、数据与关系",
+    "画幅与交付阶段",
+    "逐字文案或无字要求"
+  ],
+  "outputs": [
+    "语义空间映射与视觉方案",
+    "最终提示词",
+    "数据层渲染计划和验收状态"
+  ],
+  "required": [
+    "design-system/tokens.json",
+    "PROMPT.md",
+    "CHECKLIST.md"
+  ],
+  "required_capabilities": [],
+  "resources": {
+    "references/examples.md": "按主题选择语义隐喻或复核非线性关系时读取"
+  },
+  "source": {
+    "commit": "55cd281f91119a4f375c29050cb9ec49e5cbdae6",
+    "license": "MIT",
+    "path": "docs/sources/celestial-data-narrative.md",
+    "repository": "hilt21/design-library",
+    "watch_paths": [
+      "docs/sources/celestial-data-narrative.md"
+    ]
+  },
+  "stages": [
+    "visual-plan",
+    "image-generation"
+  ],
+  "type": "skill"
+}
