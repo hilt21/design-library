@@ -39,7 +39,8 @@
         "design-system/compositions.json": "默认配方不满足信息结构时读取全部构图",
         "design-system/typography.json": "默认字体角色不适用时读取全部字体规则",
         "references/examples.md": "需要选构图或检查失败模式时读取",
-        "references/UPSTREAM-LICENSE.txt": "原始数据许可与署名"
+        "references/UPSTREAM-LICENSE.txt": "原始数据许可与署名",
+        "references/geometric-seam.md": "仅在明确要求单色几何拼贴、跨切口接续同一主体时读取"
       },
       "description": "图片编辑海报的配方、提示词和视觉验收",
       "domains": [
@@ -58,7 +59,8 @@
       "cases": [
         "mono-cover-zh",
         "mono-cover-en",
-        "independent-series"
+        "independent-series",
+        "monochrome-geometric-seam"
       ],
       "adaptation": {
         "relationship": "adapted",
@@ -70,7 +72,8 @@
           "按当前任务语言保留原文",
           "默认单墨，显式双色才使用两种墨",
           "明确停在请求阶段",
-          "用选定配方减少默认上下文"
+          "用选定配方减少默认上下文",
+          "补充原创的几何跨缝配方，不改变默认配方"
         ],
         "omitted": [
           "原作者示例图和第三方参考图片",
@@ -385,6 +388,184 @@
         "omitted": [
           "第三方参考截图、品牌标识及未经独立验证的分数",
           "非功能性界面控件"
+        ]
+      }
+    },
+    {
+      "id": "photo-structural-intervention",
+      "type": "skill",
+      "stages": [
+        "visual-plan",
+        "image-generation"
+      ],
+      "aliases": [
+        "照片结构延展",
+        "第二世界线稿"
+      ],
+      "entry": "SKILL.md",
+      "required_capabilities": [],
+      "source": {
+        "repository": "hilt21/design-library",
+        "commit": "6cb2b5f3da57fce6ce661d6b6995198f1ef12ac7",
+        "path": "docs/sources/photo-prompt-curation.md",
+        "license": "MIT",
+        "watch_paths": [
+          "docs/sources/photo-prompt-curation.md"
+        ]
+      },
+      "required": [
+        "PROMPT.md",
+        "CHECKLIST.md"
+      ],
+      "resources": {},
+      "description": "从照片中的真实结构生长局部线稿并校验跨缝保真",
+      "domains": [
+        "image-design"
+      ],
+      "inputs": [
+        "原照及保护区",
+        "结构接口和叙事动作",
+        "画幅与交付阶段"
+      ],
+      "outputs": [
+        "局部视觉方案",
+        "提示词与接缝验收"
+      ],
+      "cases": [
+        "bridge-rail-seam",
+        "courtyard-shadow-seam"
+      ],
+      "adaptation": {
+        "relationship": "original",
+        "retained": [
+          "唯一结构接口、方向和厚度对齐",
+          "原照主导与少量线稿"
+        ],
+        "changed": [
+          "明确保护区和确定性合成边界"
+        ],
+        "omitted": [
+          "私人会话及图片",
+          "第三方提示词和未经验证的产物"
+        ]
+      }
+    },
+    {
+      "id": "photo-material-diptych",
+      "type": "skill",
+      "stages": [
+        "visual-plan",
+        "image-generation"
+      ],
+      "aliases": [
+        "原照材质转译",
+        "上下双联海报"
+      ],
+      "entry": "SKILL.md",
+      "required_capabilities": [],
+      "source": {
+        "repository": "hilt21/design-library",
+        "commit": "6cb2b5f3da57fce6ce661d6b6995198f1ef12ac7",
+        "path": "docs/sources/photo-prompt-curation.md",
+        "license": "MIT",
+        "watch_paths": [
+          "docs/sources/photo-prompt-curation.md"
+        ]
+      },
+      "required": [
+        "PROMPT.md",
+        "CHECKLIST.md"
+      ],
+      "resources": {
+        "references/material-recipes.md": "按需选择材质并检查物理特征"
+      },
+      "description": "等高原照与材质双联海报，包括拼豆、皮影及备选配方",
+      "domains": [
+        "image-design"
+      ],
+      "inputs": [
+        "可用原照",
+        "主体特征、配方与确切文案",
+        "画幅与交付阶段"
+      ],
+      "outputs": [
+        "原照与生成区分工",
+        "可替换材质提示词及验收"
+      ],
+      "cases": [
+        "fuse-bead-kettle",
+        "shadow-puppet-boat"
+      ],
+      "adaptation": {
+        "relationship": "original",
+        "retained": [
+          "3:4 竖构图与上下等高",
+          "以材料成形方式重述主轮廓"
+        ],
+        "changed": [
+          "将照片合成与下半生成分开"
+        ],
+        "omitted": [
+          "私人会话及图片",
+          "第三方提示词和未经验证的产物"
+        ]
+      }
+    },
+    {
+      "id": "sprite-sheet-loop",
+      "type": "skill",
+      "stages": [
+        "visual-plan",
+        "image-generation"
+      ],
+      "aliases": [
+        "角色循环动图",
+        "4×4 循环图集"
+      ],
+      "entry": "SKILL.md",
+      "required_capabilities": [],
+      "source": {
+        "repository": "hilt21/design-library",
+        "commit": "6cb2b5f3da57fce6ce661d6b6995198f1ef12ac7",
+        "path": "docs/sources/photo-prompt-curation.md",
+        "license": "MIT",
+        "watch_paths": [
+          "docs/sources/photo-prompt-curation.md"
+        ]
+      },
+      "required": [
+        "PROMPT.md",
+        "CHECKLIST.md"
+      ],
+      "resources": {},
+      "description": "制作 16 帧定点角色图集并验收循环 GIF",
+      "domains": [
+        "image-design"
+      ],
+      "inputs": [
+        "可用角色参考",
+        "单一动作与锚点",
+        "帧尺寸、节奏、背景和确切文字"
+      ],
+      "outputs": [
+        "图集计划及生成提示词",
+        "循环合成和产物验收规格"
+      ],
+      "cases": [
+        "sprite-wave",
+        "sprite-nod"
+      ],
+      "adaptation": {
+        "relationship": "original",
+        "retained": [
+          "16 帧序列、姿态连续性与固定角色位置"
+        ],
+        "changed": [
+          "固定公共裁框和原点，编码后再回读"
+        ],
+        "omitted": [
+          "私人会话及图片",
+          "第三方提示词和未经验证的产物"
         ]
       }
     }

@@ -1,0 +1,68 @@
+{
+  "adaptation": {
+    "changed": [
+      "将照片合成与下半生成分开"
+    ],
+    "omitted": [
+      "私人会话及图片",
+      "第三方提示词和未经验证的产物"
+    ],
+    "relationship": "original",
+    "retained": [
+      "3:4 竖构图与上下等高",
+      "以材料成形方式重述主轮廓"
+    ]
+  },
+  "aliases": [
+    "原照材质转译",
+    "上下双联海报"
+  ],
+  "cases": [
+    "fuse-bead-kettle",
+    "shadow-puppet-boat"
+  ],
+  "content_sha256": "9abc3442715d200f8686c3059315d389a581e86375b03540875b021269168c06",
+  "description": "等高原照与材质双联海报，包括拼豆、皮影及备选配方",
+  "domains": [
+    "image-design"
+  ],
+  "entry": "SKILL.md",
+  "files": {
+    "CHECKLIST.md": "84d1d679b42455d8c4fed6d665381b8f502b880b5e4e3651d6c4541af43e2b1b",
+    "PROMPT.md": "d21c74ef10bee0deccc44dae744f0dbc20730a066378ae8b961b07ce114ae0d6",
+    "SKILL.md": "a9aa3a3d28aba4b5f91448ac7d590385fa2d2c03ffa7deeb3f6fc2f40ffaed6b",
+    "references/material-recipes.md": "82d20bc92ac541f6cceacc9f8c9e5bc8464c1c39b915a755a7639f957bda7a1b"
+  },
+  "id": "photo-material-diptych",
+  "inputs": [
+    "可用原照",
+    "主体特征、配方与确切文案",
+    "画幅与交付阶段"
+  ],
+  "outputs": [
+    "原照与生成区分工",
+    "可替换材质提示词及验收"
+  ],
+  "required": [
+    "PROMPT.md",
+    "CHECKLIST.md"
+  ],
+  "required_capabilities": [],
+  "resources": {
+    "references/material-recipes.md": "按需选择材质并检查物理特征"
+  },
+  "source": {
+    "commit": "6cb2b5f3da57fce6ce661d6b6995198f1ef12ac7",
+    "license": "MIT",
+    "path": "docs/sources/photo-prompt-curation.md",
+    "repository": "hilt21/design-library",
+    "watch_paths": [
+      "docs/sources/photo-prompt-curation.md"
+    ]
+  },
+  "stages": [
+    "visual-plan",
+    "image-generation"
+  ],
+  "type": "skill"
+}

@@ -4,12 +4,15 @@
 
 | 条目 | 当前方法范围 | 来源关系 |
 | --- | --- | --- |
-| [单色编辑海报](entries/mono-color-editorial/SKILL.md) | 配方选择、原始设计词典、提示词、正反例与验收 | adapted |
+| [单色编辑海报](entries/mono-color-editorial/SKILL.md) | 配方选择、原始设计词典、提示词、正反例、验收与可选几何跨缝配方 | adapted |
 | [星际叙事型信息可视化](entries/celestial-data-narrative/SKILL.md) | 语义空间映射、视觉 Token、提示词与数据验收 | original |
 | [技术演示稿](entries/technical-deck-design/SKILL.md) | 逐页论点、视觉表达和可编辑对象规格 | reference |
 | [Three.js 参考图建模](entries/threejs-reference-rebuild/SKILL.md) | 几何、枢轴和运动约束的设计规格 | reference |
 | [网页设计评审](entries/web-design-review/INSTRUCTIONS.md) | 基于桌面和移动截图的问题清单 | reference |
 | [渠道成稿审校](entries/channel-draft-review/INSTRUCTIONS.md) | 最小编辑、事实与语气保留 | reference |
+| [第二世界结构接口](entries/photo-structural-intervention/SKILL.md) | 从照片中的真实结构生长局部线稿并校验跨缝保真 | original |
+| [原照材质双联海报](entries/photo-material-diptych/SKILL.md) | 等高原照与材质双联海报，包括拼豆、皮影及备选配方 | original |
+| [角色图集循环动图](entries/sprite-sheet-loop/SKILL.md) | 制作 16 帧定点角色图集并验收循环 GIF | original |
 
 adapted 表示保留上游具体数据并记录适配。reference 表示根据上游思路自行编写，范围以本地入口为准。original 表示本地原创方法，参考图与第三方资产的许可单独处理。宿主运行能力通过实际验收确认。
 

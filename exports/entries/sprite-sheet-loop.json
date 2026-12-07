@@ -1,0 +1,64 @@
+{
+  "adaptation": {
+    "changed": [
+      "固定公共裁框和原点，编码后再回读"
+    ],
+    "omitted": [
+      "私人会话及图片",
+      "第三方提示词和未经验证的产物"
+    ],
+    "relationship": "original",
+    "retained": [
+      "16 帧序列、姿态连续性与固定角色位置"
+    ]
+  },
+  "aliases": [
+    "角色循环动图",
+    "4×4 循环图集"
+  ],
+  "cases": [
+    "sprite-wave",
+    "sprite-nod"
+  ],
+  "content_sha256": "f980a01f07021f62e9a5380b2f98522c76a329cb76bf9622c8d50a32c22b4596",
+  "description": "制作 16 帧定点角色图集并验收循环 GIF",
+  "domains": [
+    "image-design"
+  ],
+  "entry": "SKILL.md",
+  "files": {
+    "CHECKLIST.md": "fc56972f8fe6ade6e07420f9ac8dab7ea068ba9bf32c905bac007b38a7f4d89e",
+    "PROMPT.md": "1c45a3357c96f00f9fa22e759e0c2ddbb69172725d324e5a31dadc2968dc53a1",
+    "SKILL.md": "3ad3fb3824ecd11d888dc16b68700ec284a1fdfce4b97d6bee7872785bdf66bd"
+  },
+  "id": "sprite-sheet-loop",
+  "inputs": [
+    "可用角色参考",
+    "单一动作与锚点",
+    "帧尺寸、节奏、背景和确切文字"
+  ],
+  "outputs": [
+    "图集计划及生成提示词",
+    "循环合成和产物验收规格"
+  ],
+  "required": [
+    "PROMPT.md",
+    "CHECKLIST.md"
+  ],
+  "required_capabilities": [],
+  "resources": {},
+  "source": {
+    "commit": "6cb2b5f3da57fce6ce661d6b6995198f1ef12ac7",
+    "license": "MIT",
+    "path": "docs/sources/photo-prompt-curation.md",
+    "repository": "hilt21/design-library",
+    "watch_paths": [
+      "docs/sources/photo-prompt-curation.md"
+    ]
+  },
+  "stages": [
+    "visual-plan",
+    "image-generation"
+  ],
+  "type": "skill"
+}
