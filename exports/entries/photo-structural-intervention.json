@@ -1,0 +1,65 @@
+{
+  "adaptation": {
+    "changed": [
+      "明确保护区和确定性合成边界"
+    ],
+    "omitted": [
+      "私人会话及图片",
+      "第三方提示词和未经验证的产物"
+    ],
+    "relationship": "original",
+    "retained": [
+      "唯一结构接口、方向和厚度对齐",
+      "原照主导与少量线稿"
+    ]
+  },
+  "aliases": [
+    "照片结构延展",
+    "第二世界线稿"
+  ],
+  "cases": [
+    "bridge-rail-seam",
+    "courtyard-shadow-seam"
+  ],
+  "content_sha256": "c9dba3df752595b8bf1ffd7abf0949c9cdda3e96adad04c28452d44d8a2da08b",
+  "description": "从照片中的真实结构生长局部线稿并校验跨缝保真",
+  "domains": [
+    "image-design"
+  ],
+  "entry": "SKILL.md",
+  "files": {
+    "CHECKLIST.md": "da6ce92eed9fca1e694938a9cc3f82d290a53c05c9545b2dc400accb9b4025b5",
+    "PROMPT.md": "d92b2ce73408f106b7d26b306e5b1cf32b583d0a89243eb184d995e27941226c",
+    "SKILL.md": "8e22c75f6345128ebcacbc9c00ff453b7e342a1a0e3f81fd147d7ed9ae4766cf"
+  },
+  "id": "photo-structural-intervention",
+  "inputs": [
+    "原照及保护区",
+    "结构接口和叙事动作",
+    "画幅与交付阶段"
+  ],
+  "outputs": [
+    "局部视觉方案",
+    "提示词与接缝验收"
+  ],
+  "required": [
+    "PROMPT.md",
+    "CHECKLIST.md"
+  ],
+  "required_capabilities": [],
+  "resources": {},
+  "source": {
+    "commit": "6cb2b5f3da57fce6ce661d6b6995198f1ef12ac7",
+    "license": "MIT",
+    "path": "docs/sources/photo-prompt-curation.md",
+    "repository": "hilt21/design-library",
+    "watch_paths": [
+      "docs/sources/photo-prompt-curation.md"
+    ]
+  },
+  "stages": [
+    "visual-plan",
+    "image-generation"
+  ],
+  "type": "skill"
+}

@@ -48,7 +48,61 @@
       ],
       "id": "mono-color-editorial",
       "manifest": "exports/entries/mono-color-editorial.json",
-      "sha256": "a5a0938c4a42cd2595f802b8c0703dcbc4ac100d0e631778ea7424205c9c692d",
+      "sha256": "dd2f242ca93b9e268f4f60bf6e884a3d959de98a917be01c61c140b560ef56ed",
+      "stages": [
+        "visual-plan",
+        "image-generation"
+      ],
+      "type": "skill"
+    },
+    "photo-material-diptych": {
+      "aliases": [
+        "原照材质转译",
+        "上下双联海报"
+      ],
+      "description": "等高原照与材质双联海报，包括拼豆、皮影及备选配方",
+      "domains": [
+        "image-design"
+      ],
+      "id": "photo-material-diptych",
+      "manifest": "exports/entries/photo-material-diptych.json",
+      "sha256": "4c358a7d44e927080b12d5e1fbaa68feff1d2439563f59ddbe0558fe5c57fb34",
+      "stages": [
+        "visual-plan",
+        "image-generation"
+      ],
+      "type": "skill"
+    },
+    "photo-structural-intervention": {
+      "aliases": [
+        "照片结构延展",
+        "第二世界线稿"
+      ],
+      "description": "从照片中的真实结构生长局部线稿并校验跨缝保真",
+      "domains": [
+        "image-design"
+      ],
+      "id": "photo-structural-intervention",
+      "manifest": "exports/entries/photo-structural-intervention.json",
+      "sha256": "0e0f56a823caff727f331ce46f13dad6f18a7e285f8119e006d64f036540ada5",
+      "stages": [
+        "visual-plan",
+        "image-generation"
+      ],
+      "type": "skill"
+    },
+    "sprite-sheet-loop": {
+      "aliases": [
+        "角色循环动图",
+        "4×4 循环图集"
+      ],
+      "description": "制作 16 帧定点角色图集并验收循环 GIF",
+      "domains": [
+        "image-design"
+      ],
+      "id": "sprite-sheet-loop",
+      "manifest": "exports/entries/sprite-sheet-loop.json",
+      "sha256": "6c402ea29bd13ba464823d6178f4c3e73a0c73710281a49b01bab220702c5df1",
       "stages": [
         "visual-plan",
         "image-generation"
