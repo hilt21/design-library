@@ -1,0 +1,6 @@
+# Seasonal Landscape Design: design provenance
+
+- Date: 2026-12-13. Origin: locally authored seasonal-landscape-design v0.1.0 method package, developed from a user-provided conceptual Year of the Goat park entrance rendering and a synthesis of public horticultural and temporary installation guidance.
+- Sources: RHS show judging and bedding displays; NC State Extension and UF/IFAS landscape design; Gardens by the Bay and Longwood Gardens seasonal displays; HSE temporary structures; US Access Board; DarkSky/IES; APGA. Source URLs, access limitations and applicability are recorded in the entry's references/sources.md.
+- The six gates, planting roles, composition patterns, scoring rubric, fabrication interfaces and test scenarios are original local synthesis, not official standards or certification. No external repository code or data is imported. MIT applies to the locally authored method text only; third-party guidance and the user reference image are not redistributed.
+- Preserve the full method package and distinguish concept design from engineering approval. Source image is not a measured site or verified production asset. Actual agent end-to-end runs, local regulation, plant availability and manufacturing validation remain pending.
