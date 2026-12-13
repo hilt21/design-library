@@ -1,0 +1,89 @@
+{
+  "adaptation": {
+    "changed": [
+      "登记本地来源提交及可检索的领域与阶段",
+      "明确调用方阶段权限与生成边界，保留全部原始设计方法"
+    ],
+    "omitted": [
+      "用户参考图及第三方图像资产",
+      "未经实际验收的生成、施工及合规能力主张"
+    ],
+    "relationship": "original",
+    "retained": [
+      "原始 v0.1.0 六道质量门、植物角色与构图模式",
+      "九维评价、安全硬门、行业来源、羊年案例、模板和七个回归用例"
+    ]
+  },
+  "aliases": [
+    "节庆园艺景观",
+    "节庆景观设计",
+    "生肖景观布置"
+  ],
+  "cases": [
+    "E01",
+    "E02",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "E07"
+  ],
+  "content_sha256": "84d8aca3f9af2c089190f3f1e418c1c98d9f1a10899d943fe2285e5b81674cde",
+  "description": "公共空间节庆园艺景观的概念、植物配置、造型制造接口与分阶段审核",
+  "domains": [
+    "landscape-design"
+  ],
+  "entry": "SKILL.md",
+  "files": {
+    "SKILL.md": "c16798950061c95e51a55a24fa39bf501c3599bbcbbb0006c8d2d3e6bb4c4542",
+    "assets/deliverable.md": "886102ead0931632862d747dcee6f0c9ae434459bd1902d1a46e03d8c29f9be1",
+    "assets/design-brief.md": "5e9802835e0589c72b24a4ca92d6c85b8ecd4b38526d15b09327e8a7c9ee6022",
+    "evals/cases.md": "ea245f4c88d58fe177c9315b7cb01ce7595385d1f016343afbd29b9e07576911",
+    "references/design-principles.md": "e674b01b437752dcdc9e005af0aab32095a98a7bb29a4f80d029e790e34cd7f8",
+    "references/goat-year-case.md": "7aeeae2d089a9868c8510b1d25dc7e859f57ca9b1bb9d08c9def92f094bd25f3",
+    "references/planting-and-production.md": "a8f62a9980c805716bff3ecf5fa6e47b1999ba00524ff9ff429c3ad7aa252a42",
+    "references/review-and-safety.md": "195a855ba1ab4d0d13602c681bd6de0bad36a34888fa3b441edf0ad27e8250fd",
+    "references/sources.md": "c40d8830231aaf526e1de35f0f7090a6f8b726be121e304074d6e7b15ffd62a3"
+  },
+  "id": "seasonal-landscape-design",
+  "inputs": [
+    "场地照片、实测尺寸与通行约束",
+    "节庆主题、地域文化与体验目标",
+    "气候、展期、预算、供应和制造条件",
+    "目标交付阶段"
+  ],
+  "outputs": [
+    "概念方案、空间构图与视觉 token",
+    "植物矩阵、用量依据与道具制造接口",
+    "质量门结果、证据与待验证事项"
+  ],
+  "required": [
+    "references/design-principles.md",
+    "references/planting-and-production.md",
+    "references/review-and-safety.md",
+    "assets/design-brief.md",
+    "assets/deliverable.md"
+  ],
+  "required_capabilities": [],
+  "resources": {
+    "evals/cases.md": "进行回归测试与独立代理验收时读取",
+    "references/goat-year-case.md": "复用羊年案例或单图审核时读取",
+    "references/sources.md": "核对行业依据、适用条件与法规缺口时读取"
+  },
+  "source": {
+    "commit": "95ec570567cd74d649a4cfd1a0ca14fdfe3b75f8",
+    "license": "MIT",
+    "path": "docs/sources/seasonal-landscape-design.md",
+    "repository": "hilt21/design-library",
+    "watch_paths": [
+      "docs/sources/seasonal-landscape-design.md"
+    ]
+  },
+  "stages": [
+    "landscape-concept",
+    "landscape-detail",
+    "landscape-review",
+    "image-generation"
+  ],
+  "type": "skill"
+}

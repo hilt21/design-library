@@ -13,6 +13,7 @@
 | [第二世界结构接口](entries/photo-structural-intervention/SKILL.md) | 从照片中的真实结构生长局部线稿并校验跨缝保真 | original |
 | [原照材质双联海报](entries/photo-material-diptych/SKILL.md) | 等高原照与材质双联海报，包括拼豆、皮影及备选配方 | original |
 | [角色图集循环动图](entries/sprite-sheet-loop/SKILL.md) | 制作 16 帧定点角色图集并验收循环 GIF | original |
+| [节庆园艺景观设计](entries/seasonal-landscape-design/SKILL.md) | 公共空间节庆方案、植物配置、造型制造接口与分阶段审核 | original |
 
 adapted 表示保留上游具体数据并记录适配。reference 表示根据上游思路自行编写，范围以本地入口为准。original 表示本地原创方法，参考图与第三方资产的许可单独处理。宿主运行能力通过实际验收确认。
 

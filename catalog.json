@@ -568,6 +568,83 @@
           "第三方提示词和未经验证的产物"
         ]
       }
+    },
+    {
+      "id": "seasonal-landscape-design",
+      "type": "skill",
+      "stages": [
+        "landscape-concept",
+        "landscape-detail",
+        "landscape-review",
+        "image-generation"
+      ],
+      "aliases": [
+        "节庆园艺景观",
+        "节庆景观设计",
+        "生肖景观布置"
+      ],
+      "entry": "SKILL.md",
+      "required_capabilities": [],
+      "source": {
+        "repository": "hilt21/design-library",
+        "commit": "95ec570567cd74d649a4cfd1a0ca14fdfe3b75f8",
+        "path": "docs/sources/seasonal-landscape-design.md",
+        "license": "MIT",
+        "watch_paths": [
+          "docs/sources/seasonal-landscape-design.md"
+        ]
+      },
+      "required": [
+        "references/design-principles.md",
+        "references/planting-and-production.md",
+        "references/review-and-safety.md",
+        "assets/design-brief.md",
+        "assets/deliverable.md"
+      ],
+      "resources": {
+        "references/sources.md": "核对行业依据、适用条件与法规缺口时读取",
+        "references/goat-year-case.md": "复用羊年案例或单图审核时读取",
+        "evals/cases.md": "进行回归测试与独立代理验收时读取"
+      },
+      "description": "公共空间节庆园艺景观的概念、植物配置、造型制造接口与分阶段审核",
+      "domains": [
+        "landscape-design"
+      ],
+      "inputs": [
+        "场地照片、实测尺寸与通行约束",
+        "节庆主题、地域文化与体验目标",
+        "气候、展期、预算、供应和制造条件",
+        "目标交付阶段"
+      ],
+      "outputs": [
+        "概念方案、空间构图与视觉 token",
+        "植物矩阵、用量依据与道具制造接口",
+        "质量门结果、证据与待验证事项"
+      ],
+      "cases": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "adaptation": {
+        "relationship": "original",
+        "retained": [
+          "原始 v0.1.0 六道质量门、植物角色与构图模式",
+          "九维评价、安全硬门、行业来源、羊年案例、模板和七个回归用例"
+        ],
+        "changed": [
+          "登记本地来源提交及可检索的领域与阶段",
+          "明确调用方阶段权限与生成边界，保留全部原始设计方法"
+        ],
+        "omitted": [
+          "用户参考图及第三方图像资产",
+          "未经实际验收的生成、施工及合规能力主张"
+        ]
+      }
     }
   ],
   "references": [
