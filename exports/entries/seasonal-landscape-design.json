@@ -2,7 +2,9 @@
   "adaptation": {
     "changed": [
       "登记本地来源提交及可检索的领域与阶段",
-      "明确调用方阶段权限与生成边界，保留全部原始设计方法"
+      "明确调用方阶段权限与生成边界，保留全部原始设计方法",
+      "v0.2.0 增加基线隔离、设计合同、中轴条件开关、实图比较、限次修正与 E08 至 E18",
+      "补充清场引用核对、主体与投影分层、影区纹理和逐视点核验，增加 E19 至 E22"
     ],
     "omitted": [
       "用户参考图及第三方图像资产",
@@ -26,23 +28,40 @@
     "E04",
     "E05",
     "E06",
-    "E07"
+    "E07",
+    "E08",
+    "E09",
+    "E10",
+    "E11",
+    "E12",
+    "E13",
+    "E14",
+    "E15",
+    "E16",
+    "E17",
+    "E18",
+    "E19",
+    "E20",
+    "E21",
+    "E22"
   ],
-  "content_sha256": "84d8aca3f9af2c089190f3f1e418c1c98d9f1a10899d943fe2285e5b81674cde",
+  "content_sha256": "2cbe1acf326854abe958e43b077635bcb3fe89cb17ec98a1c68fdfff9ca433b5",
   "description": "公共空间节庆园艺景观的概念、植物配置、造型制造接口与分阶段审核",
   "domains": [
     "landscape-design"
   ],
   "entry": "SKILL.md",
   "files": {
-    "SKILL.md": "c16798950061c95e51a55a24fa39bf501c3599bbcbbb0006c8d2d3e6bb4c4542",
-    "assets/deliverable.md": "886102ead0931632862d747dcee6f0c9ae434459bd1902d1a46e03d8c29f9be1",
-    "assets/design-brief.md": "5e9802835e0589c72b24a4ca92d6c85b8ecd4b38526d15b09327e8a7c9ee6022",
-    "evals/cases.md": "ea245f4c88d58fe177c9315b7cb01ce7595385d1f016343afbd29b9e07576911",
-    "references/design-principles.md": "e674b01b437752dcdc9e005af0aab32095a98a7bb29a4f80d029e790e34cd7f8",
+    "SKILL.md": "eeaf5d97a023080abed1901b2da4fe15dc585c5e1b954b06b88dd13eadba884b",
+    "assets/deliverable.md": "75e2a4c711feadc245e4e32228df64ffbc5b83e308a4da0da2fc427b96617cb7",
+    "assets/design-brief.md": "abc5a6f71e6706b81eed70df5782a7de5d67c403048ab3c98149e35584da6216",
+    "assets/design-contract.schema.json": "22dd523e9b0f47adb916a3a03459746270efcb6bc137aceccef9bcf4facec7ca",
+    "evals/cases.md": "bcd0276bdc544f356d35c44e1e129003e826dab064f547318ebec88560073ae3",
+    "references/design-principles.md": "326b13c871e1d5fc1b8bcf332f8ab98684c156c15645b4bed7ab85b2b52b128e",
     "references/goat-year-case.md": "7aeeae2d089a9868c8510b1d25dc7e859f57ca9b1bb9d08c9def92f094bd25f3",
     "references/planting-and-production.md": "a8f62a9980c805716bff3ecf5fa6e47b1999ba00524ff9ff429c3ad7aa252a42",
-    "references/review-and-safety.md": "195a855ba1ab4d0d13602c681bd6de0bad36a34888fa3b441edf0ad27e8250fd",
+    "references/review-and-safety.md": "0dab2dac7ff6ecb7c83c1cb40fddfef373fa2c6d9211086d7809407b0436ca48",
+    "references/site-image-checks.md": "1cd05a6d983d4599b5538357c4211f84b399fc385d7ce827ae278a9fdfabaffe",
     "references/sources.md": "c40d8830231aaf526e1de35f0f7090a6f8b726be121e304074d6e7b15ffd62a3"
   },
   "id": "seasonal-landscape-design",
@@ -55,7 +74,8 @@
   "outputs": [
     "概念方案、空间构图与视觉 token",
     "植物矩阵、用量依据与道具制造接口",
-    "质量门结果、证据与待验证事项"
+    "质量门结果、证据与待验证事项",
+    "分方案设计合同、实图复验及修正记录"
   ],
   "required": [
     "references/design-principles.md",
@@ -66,12 +86,14 @@
   ],
   "required_capabilities": [],
   "resources": {
+    "assets/design-contract.schema.json": "G2 锁版、按约生成或合同审核时读取",
     "evals/cases.md": "进行回归测试与独立代理验收时读取",
-    "references/goat-year-case.md": "复用羊年案例或单图审核时读取",
+    "references/goat-year-case.md": "仅在明确要求分析或复用该历史案例时读取",
+    "references/site-image-checks.md": "清场、局部合成或多视图任务开始时读取，审核时复用",
     "references/sources.md": "核对行业依据、适用条件与法规缺口时读取"
   },
   "source": {
-    "commit": "95ec570567cd74d649a4cfd1a0ca14fdfe3b75f8",
+    "commit": "ce49376d1ef9756e623627e1d1b0d667e75188e6",
     "license": "MIT",
     "path": "docs/sources/seasonal-landscape-design.md",
     "repository": "hilt21/design-library",
