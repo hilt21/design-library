@@ -103,7 +103,7 @@
       ],
       "id": "seasonal-landscape-design",
       "manifest": "exports/entries/seasonal-landscape-design.json",
-      "sha256": "3900ed645b8e464c1353768cbd45d17be514fe45d467b26508a55b3292ffa820",
+      "sha256": "eb8defe384e1a6f677cfad617938fed5ef59cbb9d7c207f66bdf5e6423209e0f",
       "stages": [
         "landscape-concept",
         "landscape-detail",

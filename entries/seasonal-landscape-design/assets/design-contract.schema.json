@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Seasonal landscape design contract 0.2.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "scheme_id", "revision", "site_baseline", "approved_references", "composition",
+    "elements", "planting", "editable_regions", "protected_regions", "constraints",
+    "negative_constraints", "acceptance_criteria", "assumptions", "retry_budget"
+  ],
+  "properties": {
+    "scheme_id": {"$ref": "#/$defs/text"},
+    "revision": {"type": "integer", "minimum": 1},
+    "site_baseline": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "version", "view", "inferred_regions"],
+      "properties": {
+        "id": {"$ref": "#/$defs/text"},
+        "version": {"$ref": "#/$defs/text"},
+        "view": {"$ref": "#/$defs/text"},
+        "inferred_regions": {"$ref": "#/$defs/list"}
+      }
+    },
+    "approved_references": {"$ref": "#/$defs/list"},
+    "composition": {"$ref": "#/$defs/text"},
+    "elements": {
+      "$ref": "#/$defs/map",
+      "additionalProperties": {
+        "type": "object", "additionalProperties": false,
+        "required": ["quantity", "form", "material", "position", "role"],
+        "properties": {
+          "quantity": {"type": "integer", "minimum": 1},
+          "form": {"$ref": "#/$defs/text"},
+          "material": {"$ref": "#/$defs/text"},
+          "position": {"$ref": "#/$defs/text"},
+          "role": {"$ref": "#/$defs/text"}
+        }
+      }
+    },
+    "planting": {
+      "type": "object", "additionalProperties": false,
+      "required": ["roles", "grouping", "palette", "layers"],
+      "properties": {
+        "roles": {"$ref": "#/$defs/regions"},
+        "grouping": {"$ref": "#/$defs/text"},
+        "palette": {"$ref": "#/$defs/text"},
+        "layers": {"$ref": "#/$defs/text"}
+      }
+    },
+    "editable_regions": {"$ref": "#/$defs/regions"},
+    "protected_regions": {"$ref": "#/$defs/regions"},
+    "constraints": {
+      "type": "object", "additionalProperties": false,
+      "required": ["hard", "soft", "optional", "unknown"],
+      "properties": {
+        "hard": {"$ref": "#/$defs/list"},
+        "soft": {"$ref": "#/$defs/list"},
+        "unknown": {"$ref": "#/$defs/list"},
+        "optional": {
+          "type": "object",
+          "properties": {"central_axis_clear": {"$ref": "#/$defs/switch", "default": {"enabled": false}}},
+          "additionalProperties": {"$ref": "#/$defs/switch"}
+        }
+      }
+    },
+    "negative_constraints": {"$ref": "#/$defs/list"},
+    "acceptance_criteria": {
+      "$ref": "#/$defs/map",
+      "additionalProperties": {
+        "type": "object", "additionalProperties": false,
+        "required": ["target", "method", "expected"],
+        "properties": {
+          "target": {"$ref": "#/$defs/text"},
+          "method": {"$ref": "#/$defs/text"},
+          "expected": {"$ref": "#/$defs/text"}
+        }
+      }
+    },
+    "assumptions": {"$ref": "#/$defs/list"},
+    "retry_budget": {"type": "integer", "minimum": 0}
+  },
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "list": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/text"}},
+    "map": {"type": "object", "minProperties": 1, "propertyNames": {"$ref": "#/$defs/text"}},
+    "regions": {"$ref": "#/$defs/map", "additionalProperties": {"$ref": "#/$defs/text"}},
+    "switch": {
+      "type": "object", "additionalProperties": false,
+      "required": ["enabled"],
+      "properties": {
+        "enabled": {"type": "boolean"},
+        "source": {"enum": ["user", "brief", "confirmed_function"]},
+        "evidence": {"$ref": "#/$defs/text"},
+        "scope": {"$ref": "#/$defs/text"}
+      },
+      "if": {"properties": {"enabled": {"const": true}}},
+      "then": {"required": ["source", "evidence", "scope"]}
+    }
+  }
+}
