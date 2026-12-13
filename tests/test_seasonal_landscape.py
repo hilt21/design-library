@@ -20,9 +20,9 @@ class LandscapePackage(unittest.TestCase):
     def test_case_inventory_and_progressive_loading(self):
         manifest = json.loads((ROOT / f"exports/entries/{ENTRY}.json").read_text(encoding="utf-8"))
         cases = (FOLDER / "evals/cases.md").read_text(encoding="utf-8")
-        self.assertEqual(manifest["cases"], [f"E{i:02}" for i in range(1, 19)])
+        self.assertEqual(manifest["cases"], [f"E{i:02}" for i in range(1, 23)])
         self.assertEqual(re.findall(r"^\| (E\d+) ", cases, re.M), manifest["cases"])
-        for path in (CONTRACT, "references/goat-year-case.md", "evals/cases.md"):
+        for path in (CONTRACT, "references/site-image-checks.md", "references/goat-year-case.md", "evals/cases.md"):
             self.assertIn(path, manifest["resources"])
             self.assertNotIn(path, manifest["required"])
 
@@ -80,3 +80,22 @@ class LandscapeSchema(unittest.TestCase):
                 target[key] = value
                 self.assertFalse(self.validator.is_valid(self.data))
                 target[key] = previous
+
+    def test_site_view_needs_its_own_regions(self):
+        view = {"basis": "site_photo", "reference": "left-v1", "visibility": {"P1": "partial"}}
+        self.data["additional_views"] = {"left": view}
+        self.assertFalse(self.validator.is_valid(self.data))
+        view["editable_regions"] = {"A": "front"}
+        self.assertFalse(self.validator.is_valid(self.data))
+        view["protected_regions"] = {"B": "steps"}
+        self.validator.validate(self.data)
+
+    def test_inferred_view_needs_evidence_and_visibility(self):
+        view = {"basis": "inferred", "reference": "front view and plan", "visibility": {"P1": "unknown"}}
+        self.data["additional_views"] = {"rear": view}
+        self.validator.validate(self.data)
+        for field, invalid in [("visibility", {}), ("visibility", {"P1": "invented"}),
+                               ("basis", "verified"), ("reference", "")]:
+            with self.subTest(field=field):
+                self.data["additional_views"]["rear"] = {**view, field: invalid}
+                self.assertFalse(self.validator.is_valid(self.data))

@@ -605,7 +605,8 @@
         "references/sources.md": "核对行业依据、适用条件与法规缺口时读取",
         "references/goat-year-case.md": "仅在明确要求分析或复用该历史案例时读取",
         "evals/cases.md": "进行回归测试与独立代理验收时读取",
-        "assets/design-contract.schema.json": "G2 锁版、按约生成或合同审核时读取"
+        "assets/design-contract.schema.json": "G2 锁版、按约生成或合同审核时读取",
+        "references/site-image-checks.md": "清场、局部合成或多视图任务开始时读取，审核时复用"
       },
       "description": "公共空间节庆园艺景观的概念、植物配置、造型制造接口与分阶段审核",
       "domains": [
@@ -641,7 +642,11 @@
         "E15",
         "E16",
         "E17",
-        "E18"
+        "E18",
+        "E19",
+        "E20",
+        "E21",
+        "E22"
       ],
       "adaptation": {
         "relationship": "original",
@@ -652,7 +657,8 @@
         "changed": [
           "登记本地来源提交及可检索的领域与阶段",
           "明确调用方阶段权限与生成边界，保留全部原始设计方法",
-          "v0.2.0 增加基线隔离、设计合同、中轴条件开关、实图比较、限次修正与 E08 至 E18"
+          "v0.2.0 增加基线隔离、设计合同、中轴条件开关、实图比较、限次修正与 E08 至 E18",
+          "补充清场引用核对、主体与投影分层、影区纹理和逐视点核验，增加 E19 至 E22"
         ],
         "omitted": [
           "用户参考图及第三方图像资产",

@@ -21,6 +21,25 @@
         "inferred_regions": {"$ref": "#/$defs/list"}
       }
     },
+    "additional_views": {
+      "$ref": "#/$defs/map",
+      "additionalProperties": {
+        "type": "object", "additionalProperties": false,
+        "required": ["basis", "reference", "visibility"],
+        "properties": {
+          "basis": {"enum": ["site_photo", "inferred"]},
+          "reference": {"$ref": "#/$defs/text"},
+          "visibility": {
+            "$ref": "#/$defs/map",
+            "additionalProperties": {"enum": ["visible", "partial", "occluded", "unknown"]}
+          },
+          "editable_regions": {"$ref": "#/$defs/regions"},
+          "protected_regions": {"$ref": "#/$defs/regions"}
+        },
+        "if": {"properties": {"basis": {"const": "site_photo"}}},
+        "then": {"required": ["editable_regions", "protected_regions"]}
+      }
+    },
     "approved_references": {"$ref": "#/$defs/list"},
     "composition": {"$ref": "#/$defs/text"},
     "elements": {
