@@ -91,6 +91,27 @@
       ],
       "type": "skill"
     },
+    "seasonal-landscape-design": {
+      "aliases": [
+        "节庆园艺景观",
+        "节庆景观设计",
+        "生肖景观布置"
+      ],
+      "description": "公共空间节庆园艺景观的概念、植物配置、造型制造接口与分阶段审核",
+      "domains": [
+        "landscape-design"
+      ],
+      "id": "seasonal-landscape-design",
+      "manifest": "exports/entries/seasonal-landscape-design.json",
+      "sha256": "3900ed645b8e464c1353768cbd45d17be514fe45d467b26508a55b3292ffa820",
+      "stages": [
+        "landscape-concept",
+        "landscape-detail",
+        "landscape-review",
+        "image-generation"
+      ],
+      "type": "skill"
+    },
     "sprite-sheet-loop": {
       "aliases": [
         "角色循环动图",
